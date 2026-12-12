@@ -1278,10 +1278,41 @@ input,select,textarea{ font:inherit; color:inherit; }
    RESPONSIVE
    ========================================================= */
 @media (max-width:1180px){
-  .shell{ width:calc(100% - 88px); }
-  .ribbon__list{ grid-template-columns:repeat(3,minmax(0,1fr)); row-gap:12px; }
+  .shell{ width:calc(100% - 88px); }  .ribbon__list{ grid-template-columns:repeat(3,minmax(0,1fr)); row-gap:12px; }
   .ribbon__list li:nth-child(4){ border-left:0; padding-left:0; }
   .hero__facts div{ padding-right:26px; margin-right:26px; }
+}
+
+/* tablet band: 3 columns get narrow, so the marks shrink with the card */
+@media (min-width:769px) and (max-width:1024px){
+  .partner__plate{ height:62px; }
+  .partner__plate img{ max-height:24px; }
+  .partner--bchain .partner__plate img{ max-height:13.5px; }
+  .partner--expomate .partner__plate img{ max-height:27px; }
+}
+
+/* two-column band, wide cards */
+@media (min-width:641px) and (max-width:768px){
+  .partner__plate{ height:76px; }
+  .partner__plate img{ max-height:34px; }
+  .partner--bchain .partner__plate img{ max-height:21px; }
+  .partner--expomate .partner__plate img{ max-height:38px; }
+}
+
+/* two-column band, narrow cards */
+@media (min-width:481px) and (max-width:640px){
+  .partner__plate{ height:58px; }
+  .partner__plate img{ max-height:22px; }
+  .partner--bchain .partner__plate img{ max-height:12px; }
+  .partner--expomate .partner__plate img{ max-height:24px; }
+}
+
+/* single column */
+@media (max-width:480px){
+  .partner__plate{ height:64px; }
+  .partner__plate img{ max-height:32px; }
+  .partner--bchain .partner__plate img{ max-height:17px; }
+  .partner--expomate .partner__plate img{ max-height:34px; }
 }
 
 @media (max-width:1024px){
@@ -1446,8 +1477,6 @@ input,select,textarea{ font:inherit; color:inherit; }
   .partners__aside{ grid-column:1; padding-left:0; margin-top:16px; }
   .partners__label{ flex-direction:column; gap:6px; }
   .partner > a{ padding:16px 16px 18px; }
-  .partner__plate{ height:clamp(54px, 13.5vw, 66px); }
-  .partner--expomate{ --logo-h:30px; }
 
   .footer__nav{ grid-template-columns:1fr 1fr; gap:26px 20px; }
   .footer__bottom{ flex-direction:column; }
