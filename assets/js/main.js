@@ -195,12 +195,35 @@
         return;
       }
 
-      // Connected endpoint: submit natively to Formspree
+      // Connected endpoint: send with fetch and stay on the page
       if (hint) {
         hint.className = 'form__hint is-ok';
         hint.textContent = '전송 중입니다…';
       }
-      form.submit();
+      var submitBtn = document.getElementById('formSubmit');
+      if (submitBtn) { submitBtn.disabled = true; }
+
+      fetch(endpoint, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' }
+      }).then(function (res) {
+        if (!res.ok) { throw new Error('submit failed'); }
+        form.reset();
+        if (hint) {
+          hint.className = 'form__hint is-ok';
+          hint.textContent = '상담 신청이 접수되었습니다. 남겨 주신 연락처로 영업일 기준 회신드립니다.';
+        }
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.querySelector('span').textContent = '상담 신청 보내기';
+        }
+        form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }).catch(function () {
+        // Fall back to a normal form post if the script request is refused
+        if (submitBtn) { submitBtn.disabled = false; }
+        form.submit();
+      });
     });
   }
 
