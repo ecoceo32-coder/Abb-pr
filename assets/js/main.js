@@ -143,6 +143,11 @@
     var endpoint = form.getAttribute('action') || '';
     var notConnected = endpoint.indexOf('YOUR_FORM_ID') !== -1;
 
+    if (hint && /[?&]sent=1(&|$)/.test(location.search)) {
+      hint.className = 'form__hint is-ok';
+      hint.textContent = '상담 신청이 접수되었습니다. 남겨 주신 연락처로 영업일 기준 회신드립니다.';
+    }
+
     function clearError(field) {
       field.classList.remove('is-error');
     }
