@@ -1543,7 +1543,7 @@ input,select,textarea{ font:inherit; color:inherit; }
   content:""; position:absolute; inset:0; pointer-events:none;
   background:radial-gradient(1100px 420px at 84% 0%, rgba(169,132,67,.18), transparent 62%);
 }
-.blog-hero__inner{ position:relative; max-width:920px; }
+.blog-hero__inner{ position:relative; max-width:none; }
 .blog-hero h1{
   font-size:clamp(1.95rem,3.7vw,3.05rem);
   line-height:1.2; letter-spacing:-.045em;
