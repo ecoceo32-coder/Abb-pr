@@ -1755,6 +1755,10 @@ input,select,textarea{ font:inherit; color:inherit; }
 }
 .post-table tbody td{ color:var(--ink-2); }
 .post-table tbody tr:last-child th, .post-table tbody tr:last-child td{ border-bottom:0; }
+.table-hint{ display:none; }
+@media (max-width:768px){
+  .table-hint{ display:block; margin:-18px 0 26px; font-size:.75rem; color:var(--muted); }
+}
 
 .faq{ margin:6px 0 0; border-top:1px solid var(--line); }
 .faq details{ border-bottom:1px solid var(--line); }

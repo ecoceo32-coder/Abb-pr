@@ -8,6 +8,11 @@
 ```
 index.html            메인 페이지 (히어로·역량 스트립·About·핵심 역량 이미지 카드·미디어 네트워크·수치·프로젝트·프로세스·리더십·상담)
 privacy.html          개인정보 처리방침 (상담 폼 동의 링크)
+blog/index.html       블로그 목록 (인사이트 히어로 + 글 카드)
+blog/press-release-ai-search-geo.html  첫 글 — 보도자료를 내도 네이버·AI 검색에 안 뜨는 이유 5가지 (Article·FAQPage·BreadcrumbList JSON-LD)
+sitemap.xml           홈·블로그·글·개인정보처리방침
+llms.txt              AI 검색·답변 서비스용 사이트 요약(회사 정보·페이지·서비스·표기 원칙)
+robots.txt            전체 허용 + sitemap 안내
 assets/css/style.css  전체 스타일 (디자인 토큰 · 반응형 · 모션)
 assets/js/main.js     헤더 스크롤 상태 · 모바일 메뉴 · 등장 애니메이션 · 수치 카운터 · 프로젝트 필터 · 폼 검증
 assets/img/favicon.svg  로고 마크(시그널 모티프)
@@ -16,6 +21,7 @@ assets/img/service-media.jpg     미디어 릴레이션스 카드 (1200×900, 75
 assets/img/service-digital.jpg   디지털 PR·GEO 카드 (1200×900, 100KB)
 assets/img/service-global.jpg    글로벌 MICE 카드 (1200×900, 138KB)
 assets/img/craft-editorial.jpg   About 에디토리얼 밴드 (1200×800, 128KB)
+assets/img/blog-ai-search-pr.jpg   블로그 대표 이미지 (1600×900, 117KB) · -m.jpg 모바일 960w
 _shots/               검증용 캡처 스크립트 (capture.py · fullpage.py · audit.py, git 제외)
 ```
 
@@ -76,3 +82,12 @@ python3 work/abb-pr/_shots/capture.py    # 섹션별 캡처 + 레이아웃 감�
 python3 work/abb-pr/_shots/fullpage.py   # 전체 페이지 이어붙인 미리보기
 python3 work/abb-pr/_shots/audit.py      # 브레이크포인트별 넘침 검사
 ```
+
+## 블로그 운영 메모 (2026-12-13 시작)
+
+- 목록: `/blog/` · 개별 글: `/blog/{slug}.html` (정적 HTML). 상단 메뉴·푸터의 `블로그` 링크로 연결.
+- 글 한 편의 기본 구성: 질문형 H2 5~6개 → 핵심 요약(TL;DR) → 비교표 1개 → FAQ(details) → 참고 자료 → 상담 CTA.
+- 필수 JSON-LD: `Article` + `FAQPage` + `BreadcrumbList` (목록 페이지는 `Blog`).
+- 규칙: 이모지 금지, 전화번호·카카오톡 링크 금지(이메일·상담 폼만), "미디어 소유·직접 운영" 표현 금지, 없는 수치·고객사례 창작 금지.
+- 새 글을 올릴 때: 파일 추가 → `blog/index.html` 카드 추가 → `sitemap.xml` URL 추가 → `llms.txt`의 "블로그 글" 목록 갱신.
+- 연재 계획: 주 2회(사용자 지시, 2026-12-12). 정기 발행은 예약 작업으로 등록해 운영한다.
