@@ -1546,6 +1546,7 @@ input,select,textarea{ font:inherit; color:inherit; }
 .blog-hero__inner{ position:relative; max-width:920px; }
 .blog-hero h1{
   font-size:clamp(1.95rem,3.7vw,3.05rem);
+  text-wrap:balance;
   line-height:1.2; letter-spacing:-.045em;
   color:#fff; margin-bottom:20px; max-width:18em;
 }
@@ -1635,6 +1636,7 @@ input,select,textarea{ font:inherit; color:inherit; }
 .breadcrumb [aria-current="page"]{ color:var(--ink-2); }
 .article__title{
   font-size:clamp(1.8rem,3.4vw,2.85rem);
+  text-wrap:balance;
   line-height:1.26; letter-spacing:-.045em; font-weight:700;
   color:var(--ink); margin-bottom:20px;
 }
