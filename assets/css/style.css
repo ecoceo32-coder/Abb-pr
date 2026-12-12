@@ -708,7 +708,7 @@ input,select,textarea{ font:inherit; color:inherit; }
   position:relative;
   display:flex; flex-direction:column;
   padding:clamp(26px, 2.8vw, 42px);
-  background:var(--paper-2);
+  background:var(--paper);
   border:1px solid var(--line);
   transition:transform .4s var(--ease), box-shadow .4s var(--ease),
              border-color .4s var(--ease), background .4s var(--ease),
@@ -722,7 +722,7 @@ input,select,textarea{ font:inherit; color:inherit; }
 }
 .work:hover{
   transform:translateY(-5px);
-  background:var(--paper);
+  background:#fffdf8;
   border-color:var(--line-2);
   box-shadow:0 30px 60px -40px rgba(15,23,36,.34);
 }
