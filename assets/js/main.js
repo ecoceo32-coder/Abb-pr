@@ -140,8 +140,8 @@
   var form = document.getElementById('contactForm');
   if (form) {
     var hint = document.getElementById('formHint');
-    var endpoint = form.getAttribute('action') || '';
-    var notConnected = endpoint.indexOf('YOUR_FORM_ID') !== -1;
+    // 접수는 모든 홈페이지 공용 Google Apps Script 웹앱(assets/js/intake.js)으로 보낸다
+    var notConnected = false;
 
     if (hint && /[?&]sent=1(&|$)/.test(location.search)) {
       hint.className = 'form__hint is-ok';
@@ -203,26 +203,26 @@
       var submitBtn = document.getElementById('formSubmit');
       if (submitBtn) { submitBtn.disabled = true; }
 
-      fetch(endpoint, {
-        method: 'POST',
-        body: new FormData(form),
-        headers: { Accept: 'application/json' }
-      }).then(function (res) {
-        if (!res.ok) { throw new Error('submit failed'); }
-        form.reset();
-        if (hint) {
-          hint.className = 'form__hint is-ok';
-          hint.textContent = '상담 신청이 접수되었습니다. 남겨 주신 연락처로 영업일 기준 회신드립니다.';
+      Intake.sendForm('abbpr', '상담 문의', form, { '유입경로': location.pathname }).then(function (ok) {
+        if (ok) {
+          form.reset();
+          if (hint) {
+            hint.className = 'form__hint is-ok';
+            hint.textContent = '상담 신청이 접수되었습니다. 남겨 주신 연락처로 영업일 기준 회신드립니다.';
+          }
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            var lbl = submitBtn.querySelector('span');
+            if (lbl) lbl.textContent = '상담 신청 보내기';
+          }
+          form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
         }
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.querySelector('span').textContent = '상담 신청 보내기';
-        }
-        form.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }).catch(function () {
-        // Fall back to a normal form post if the script request is refused
         if (submitBtn) { submitBtn.disabled = false; }
-        form.submit();
+        if (hint) {
+          hint.className = 'form__hint is-err';
+          hint.textContent = '전송이 확인되지 않았습니다. 잠시 후 다시 시도하시거나 ecoceo32@gmail.com 으로 보내 주세요.';
+        }
       });
     });
   }
