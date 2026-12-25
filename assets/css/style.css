@@ -1134,7 +1134,6 @@ input,select,textarea{ font:inherit; color:inherit; }
   object-fit:contain;
 }
 .partner--bchain{ --logo-h:clamp(16px, 1.35vw, 20px); }
-.partner--expomate{ --logo-h:34px; }
 .partner__name{
   font-size:clamp(1rem, 1.15vw, 1.12rem); font-weight:600;
   letter-spacing:-.025em; color:#fff;
@@ -1288,7 +1287,6 @@ input,select,textarea{ font:inherit; color:inherit; }
   .partner__plate{ height:62px; }
   .partner__plate img{ max-height:24px; }
   .partner--bchain .partner__plate img{ max-height:13.5px; }
-  .partner--expomate .partner__plate img{ max-height:27px; }
 }
 
 /* two-column band, wide cards */
@@ -1296,7 +1294,6 @@ input,select,textarea{ font:inherit; color:inherit; }
   .partner__plate{ height:76px; }
   .partner__plate img{ max-height:34px; }
   .partner--bchain .partner__plate img{ max-height:21px; }
-  .partner--expomate .partner__plate img{ max-height:38px; }
 }
 
 /* two-column band, narrow cards */
@@ -1304,7 +1301,6 @@ input,select,textarea{ font:inherit; color:inherit; }
   .partner__plate{ height:58px; }
   .partner__plate img{ max-height:22px; }
   .partner--bchain .partner__plate img{ max-height:12px; }
-  .partner--expomate .partner__plate img{ max-height:24px; }
 }
 
 /* single column */
@@ -1312,7 +1308,6 @@ input,select,textarea{ font:inherit; color:inherit; }
   .partner__plate{ height:64px; }
   .partner__plate img{ max-height:32px; }
   .partner--bchain .partner__plate img{ max-height:17px; }
-  .partner--expomate .partner__plate img{ max-height:34px; }
 }
 
 @media (max-width:1024px){

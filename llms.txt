@@ -44,8 +44,8 @@
    튀르키예어·태국어·중화권 번체로. 시장별 맞춤 인트로와 미디어 킷 구성.
 3. Monitoring & Reporting (발송·성과 리포트) — 도달·오픈율·클릭율·반송·회신·기사화를 24h/72h 단위로 추적,
    캠페인 이력 누적 관리.
-4. Verified Media Network (검증 미디어 네트워크) — 블록체인투데이·AI투데이·CEO투데이·STO LINK NET·
-   퀀텀투데이 + 미디어 파트너(전자신문·아시아투데이·파이낸스투데이) + 엑스포메이트.
+4. Verified Media Network (검증 미디어 네트워크) — 블록체인투데이·AI투데이·CEO투데이·블록미디어·토큰포스트
+   + 미디어 파트너(전자신문·아시아투데이·파이낸스투데이).
 
 ## 3단계 워크플로
 
@@ -59,7 +59,7 @@
 2. 7개 언어 글로벌 현지화 배포 — 시장별 인트로·미디어 킷
 3. 성과 리포트·캠페인 운영 — 24h·72h 도달·오픈·회신·기사화 리포트
 4. AI 검색 최적화(GEO)·SEO — 검색과 AI 답변에 인용되는 구조 설계
-5. 전시·행사·글로벌 MICE 홍보 — CES 2027 대리참관 등 엑스포메이트 사업 파트너십
+5. 전시·행사·글로벌 MICE 홍보 — 전시회·컨퍼런스·박람회 캠페인 설계
 6. 글로벌 통번역·아포스티유 — 글로벌번역·아포스티유코리아·LOCAL INTERP 운영
 
 ## 블로그 글
@@ -89,10 +89,9 @@
 ## 미디어·파트너 네트워크
 
 - 운영·제휴 미디어 5곳: 블록체인투데이(https://www.blockchaintoday.co.kr/) · AI투데이(https://www.ai-today.kr/) ·
-  CEO투데이(https://www.ceotoday.kr/) · STO LINK NET(https://stolink.net/) · 퀀텀투데이(https://quantum-today.com/)
+  CEO투데이(https://www.ceotoday.kr/) · 블록미디어(https://www.blockmedia.co.kr/) · 토큰포스트(https://www.tokenpost.kr/)
 - 미디어 파트너: 전자신문(https://www.etnews.com/) · 아시아투데이(https://www.asiatoday.co.kr/) ·
   파이낸스투데이(https://www.fntoday.co.kr/)
-- 사업 파트너: 엑스포메이트 (전시회 대리참관, https://expomate.co.kr/)
 
 ## 표기 원칙
 
