@@ -1313,6 +1313,9 @@ input,select,textarea{ font:inherit; color:inherit; }
     overflow-y:auto;
   }
   .nav.is-open{ transform:none; }
+  /* 닫힌 오프캔버스 패널이 문서 가로 스크롤을 만들지 않도록 블로그 페이지에서만 닫힘 상태를 display:none 처리 */
+  .blog-page .nav{ display:none; }
+  .blog-page .nav.is-open{ display:flex; }
   .nav > a{
     width:100%;
     padding:16px 0;

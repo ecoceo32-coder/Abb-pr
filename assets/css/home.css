@@ -245,6 +245,7 @@ html[lang="en"] .hero__title { font-size: clamp(26px, 2.5vw, 35px); letter-spaci
 .trust-strip__logos a { display: flex; align-items: center; justify-content: center; height: 30px; opacity: .82; transition: opacity .15s; }
 .trust-strip__logos a:hover { opacity: 1; }
 .trust-strip__logos img { height: 24px; width: auto; max-width: 140px; object-fit: contain; }
+.trust-strip__logos img.logo--wide { max-width: 100%; }
 
 /* ---------------- generic section ---------------- */
 .section { padding: 88px 0; }
@@ -548,6 +549,7 @@ section[id], .anchor { scroll-margin-top: calc(var(--header-h) + 10px); }
 .partners__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
 .partner-logo { display: flex; align-items: center; justify-content: center; gap: 8px; height: 56px; padding: 0 14px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
 .ptn-logo img { max-height: 24px; width: auto; max-width: 150px; object-fit: contain; }
+.ptn-logo img.logo--wide { max-width: 100%; }
 .ptn-logo:hover { border-color: var(--blue-l); }
 
 /* ---------------- contact ---------------- */
