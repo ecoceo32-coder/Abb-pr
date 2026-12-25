@@ -46,7 +46,7 @@
 3. Monitoring & Reporting (발송·성과 리포트) — 도달·오픈율·클릭율·반송·회신·기사화를 24h/72h 단위로 추적,
    캠페인 이력 누적 관리.
 4. Verified Media Network (검증 미디어 네트워크) — 블록체인투데이·AI투데이·CEO투데이·블록미디어·토큰포스트
-   + 미디어 파트너(전자신문·아시아투데이·파이낸스투데이).
+   + 미디어 파트너 8곳(전자신문·아시아투데이·파이낸스투데이·코리아헤럴드·헤럴드경제·한국경제신문·서울경제신문·TV조선).
 
 ## 3단계 워크플로
 
@@ -91,8 +91,9 @@
 
 - 운영·제휴 미디어 5곳: 블록체인투데이(https://www.blockchaintoday.co.kr/) · AI투데이(https://www.ai-today.kr/) ·
   CEO투데이(https://www.ceotoday.kr/) · 블록미디어(https://www.blockmedia.co.kr/) · 토큰포스트(https://www.tokenpost.kr/)
-- 미디어 파트너: 전자신문(https://www.etnews.com/) · 아시아투데이(https://www.asiatoday.co.kr/) ·
-  파이낸스투데이(https://www.fntoday.co.kr/)
+- 미디어 파트너 8곳: 전자신문(https://www.etnews.com/) · 아시아투데이(https://www.asiatoday.co.kr/) ·
+  파이낸스투데이(https://www.fntoday.co.kr/) · 코리아헤럴드(https://www.koreaherald.com/) · 헤럴드경제(https://biz.heraldcorp.com/) ·
+  한국경제신문(https://www.hankyung.com/) · 서울경제신문(https://www.sedaily.com/) · TV조선(https://www.tvchosun.com/)
 
 ## 표기 원칙
 
