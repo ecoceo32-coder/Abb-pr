@@ -1,28 +1,40 @@
-# 주식회사 ABB — PR·미디어 컨설팅 홈페이지 시안
+# 주식회사 ABB (ABB PR) — 글로벌 PR 인텔리전스 플랫폼 홈페이지
 
-`work/abb-pr/` 는 주식회사 ABB(에이비비)의 PR·미디어 컨설팅 공식 홈페이지 시안입니다.
+`work/abb-pr/` 는 주식회사 ABB(에이비비)의 공식 홈페이지 **abbpr.kr** 입니다.
+2026-12-25 Muck Rack식 **글로벌 PR 인텔리전스 플랫폼 + PR 대행사 하이브리드** 구조로 전면 리뉴얼했습니다.
 정적 HTML/CSS/JS 한 벌로, 별도 빌드 없이 그대로 열거나 GitHub Pages에 올려 쓸 수 있습니다.
 
 ## 파일 구성
 
 ```
-index.html            메인 페이지 (히어로·역량 스트립·About·핵심 역량 이미지 카드·미디어 네트워크·수치·프로젝트·프로세스·리더십·상담)
-privacy.html          개인정보 처리방침 (상담 폼 동의 링크)
-blog/index.html       블로그 목록 (인사이트 히어로 + 글 카드)
-blog/press-release-ai-search-geo.html  첫 글 — 보도자료를 내도 네이버·AI 검색에 안 뜨는 이유 5가지 (Article·FAQPage·BreadcrumbList JSON-LD)
-sitemap.xml           홈·블로그·글·개인정보처리방침
-llms.txt              AI 검색·답변 서비스용 사이트 요약(회사 정보·페이지·서비스·표기 원칙)
-robots.txt            전체 허용 + sitemap 안내
-assets/css/style.css  전체 스타일 (디자인 토큰 · 반응형 · 모션)
-assets/js/main.js     헤더 스크롤 상태 · 모바일 메뉴 · 등장 애니메이션 · 수치 카운터 · 프로젝트 필터 · 폼 검증
-assets/img/favicon.svg  로고 마크(시그널 모티프)
-assets/img/hero-agency.jpg       히어로 풀블리드 (1672×941, 129KB)
-assets/img/service-media.jpg     미디어 릴레이션스 카드 (1200×900, 75KB)
-assets/img/service-digital.jpg   디지털 PR·GEO 카드 (1200×900, 100KB)
-assets/img/service-global.jpg    글로벌 MICE 카드 (1200×900, 138KB)
-assets/img/craft-editorial.jpg   About 에디토리얼 밴드 (1200×800, 128KB)
-assets/img/blog-ai-search-pr.jpg   블로그 대표 이미지 (1600×900, 117KB) · -m.jpg 모바일 960w
-_shots/               검증용 캡처 스크립트 (capture.py · fullpage.py · audit.py, git 제외)
+index.html                 메인 — 히어로(KPI 4) · 플랫폼 · 4대 핵심 모듈 탭 · 세계지도/국가별 차트 ·
+                           산업별 미디어 풀 · 3단계 워크플로 · 인사이트 · 파트너 · 문의 폼 · 푸터
+assets/css/home.css        홈 전용 스타일 (블로그 페이지는 기존 style.css 유지)
+assets/js/abb-data.js      기자 마스터 v3 집계 데이터 (2026-12-25: 국가별 16개국 상세 + 전체 59개국, 분야 8개)
+assets/js/abb-land.js      Natural Earth 1:110m land (public domain) — Mercator 1000×500 SVG 경로
+assets/js/home.js          KO/EN 전환 · 모듈 탭 · 인터랙티브 SVG 세계지도 · 국가/분야 차트 · 문의 폼
+assets/js/intake.js        공용 Google Apps Script 접수 헬퍼 (기존 그대로)
+assets/css/style.css       블로그(/blog/) 페이지용 스타일 (기존 그대로)
+assets/js/main.js          블로그 페이지용 스크립트 (기존 그대로)
+privacy.html               개인정보 처리방침
+blog/                      블로그 목록 + 글 4편 (기존 그대로 보존)
+sitemap.xml · robots.txt · llms.txt · BingSiteAuth.xml · CNAME
+```
+
+## 핵심 수치 (2026-12-25 · ABB PR 기자 마스터 v3)
+
+- 총 **6,727명** 검증 기자 = 국내 1,928 + 해외 59개국·지역 4,799 (글로벌 미디어 115명 포함) · 매체 **2,147곳**
+- 해외 상위: 미국 1,259 · 영국 716 · 말레이시아 276 · 싱가포르 204 · 호주 204 · 일본 159 · 인도 154 ·
+  인도네시아 140 · 뉴질랜드 131 · 캐나다 92 · 태국 85 · 필리핀 84 · UAE 71 · 베트남 67 · 스페인 67 · 독일 60
+- 산업별 미디어 풀 8개: 종합 뉴스룸 3,242 · IT·테크·AI 1,178 · 라이프·문화·미디어 657 · 비즈니스·경제·금융 584 ·
+  산업·제조·에너지 401 · 스타트업·커머스 292 · 헬스케어·바이오·뷰티 215 · 크립토·핀테크·Web3 158
+- 매체등급 표기 1,315명: T1 20 · A 282 · B 804 · T2 72 · C 105 · T3 32
+- 7개 언어 현지화 배포: EN · JA · ID · VI · TR · TH · ZH-TW
+
+데이터를 다시 만들 때:
+
+```bash
+python3 work-tmp/abbpr_renew/build_data.py   # v3 xlsx → abb-data.js · abb-land.js
 ```
 
 ## 로컬 미리보기
@@ -33,61 +45,31 @@ python3 -m http.server 8000
 # http://localhost:8000
 ```
 
-## 배포 전에 채워야 할 것
+## 콘텐츠 원칙
 
-| 항목 | 현재 상태 | 할 일 |
-|---|---|---|
-| 상담 폼 전송 | `index.html` 의 `<form action="https://formspree.io/f/YOUR_FORM_ID">` | Formspree에서 폼을 만들고 `YOUR_FORM_ID` 를 실제 ID로 교체. 미교체 상태에서는 전송 대신 안내 문구가 뜨도록 처리해 두었습니다. |
-| 도메인·canonical | canonical 미지정, OG url 없음 | 도메인 확정 후 `<link rel="canonical">`, `og:url`, `og:image` 추가 |
-| 미디어 파트너 링크 | 푸터 매체명이 실제 도메인으로 연결됨 | 2026-12-12 완료 — 블록체인투데이·AI투데이·CEO투데이·전자신문·아시아투데이·파이낸스투데이 |
-| 검색 등록 | robots.txt / sitemap.xml 없음 | 도메인 확정 후 생성, 네이버·구글 서치콘솔 등록 |
-| 대표 이미지 | `assets/img/hero-agency.jpg` (1672×941) OG/Twitter 카드 지정 | 도메인 확정 후 `og:image` 절대 URL 교체 |
-
-### GitHub Pages 배포 예시
-
-```bash
-cd work/abb-pr
-git init && git add . && git commit -m "ABB PR agency site"
-git branch -M main
-git remote add origin https://github.com/<계정>/<저장소>.git
-git push -u origin main
-# GitHub → Settings → Pages → Source: Deploy from a branch → main / (root)
-touch .nojekyll   # 필요 시
-```
-
-## 콘텐츠 원칙 (허위 실적 없음)
-
-모든 문구는 실제 운영·수행 중인 자산과 프로젝트만으로 구성했습니다.
-
-- **수치**: 미디어 파트너 6곳, 기자·언론사 네트워크 191명(2026-11-27 보도자료 228명 배포·실도달 190명, 반송 정리 후 191명 명단 기준), B2B 네트워크 28,800+, 산업군 프로젝트 6개
-- **미디어 포지션**: 매체를 소유·직접 운영한다는 표현은 쓰지 않는다. 여섯 곳의 미디어 파트너(블록체인투데이 · AI투데이 · CEO투데이 · 전자신문 · 아시아투데이 · 파이낸스투데이)와의 협업 네트워크로 설명한다. 2026-12-12 사용자 지시.
-- **프로젝트 7건**: AI투데이 / 엑스포메이트(CES 2027) / 메디지오닷컴 / 모두의 제조 AX / 글로벌번역·아포스티유코리아·LOCAL INTERP / 에코리본 에코파워 / 탐정법인 홍익
-- **문의처**: 주식회사 ABB 홍보팀 · ecoceo32@gmail.com (전화번호는 사이트에 노출하지 않음)
+- **수치**는 기자 마스터 v3에서 직접 집계한 실측값만 사용합니다. 허위 고객사·가짜 로고·가짜 수치 금지.
+- **미디어 포지션**: 매체를 소유·직접 운영한다는 표현은 쓰지 않습니다. 운영·제휴 미디어 5곳과 미디어 파트너 3곳,
+  사업 파트너(엑스포메이트)의 네트워크로 설명합니다.
+- **금지 표기 0건**: 전화번호 · 메신저 링크 · 이모지(유니코드 국기 이모지 포함) · 미완성 안내 문구 ·
+  특정 지역 커뮤니티를 가리키는 표현 · 구 디지털자산 명칭('디지털자산'으로 통일).
+- **국기**는 모두 인라인 SVG 미니 국기로 그립니다.
+- **문의처**: 주식회사 ABB 홍보팀 · ecoceo32@gmail.com. 폼은 공용 Google Apps Script(`intake.js`)로 접수.
 - **사업자 정보**: (주)에이비비 · 대표 정주필 · 817-86-02211 · 서울특별시 서초구 강남대로 365, 17층
-- 가짜 고객사 로고, 수상 이력, 후기, 파트너 로고는 넣지 않았습니다. 아이콘은 전부 인라인 SVG이며 이모지는 쓰지 않았습니다.
-- 이미지는 모두 AI 생성 스톡(에디토리얼 톤)으로, 실제 인물·고객사·로고가 아닙니다.
+- 인라인 SVG 아이콘만 사용하며 이미지는 AI 생성 스톡·기존 에디토리얼 이미지입니다(실제 인물·고객사 아님).
 
-## 검증 결과
+## 검증 (2026-12-25)
 
-- 2026-12-12 디자인 전면 개편 후 재검증: 1440 / 1024 / 768 / 390 에서 가로 스크롤·요소 넘침 0건, 콘솔 에러 0건
-- 이미지 5장 모두 `naturalWidth > 0` 로드, lazy 이미지는 스크롤 후 로드 확인
-- 모바일 메뉴: 스크롤 후 열어도 패널이 잘리지 않도록 헤더 `backdrop-filter` 예외 처리
-- 프로젝트 필터(Finance 1건), 수치 카운터(5곳·191명·28,800+·6개), 폼 검증·미연동 안내, 앵커 오프셋(92px) 동작 확인
-- 캡처: `browser/abb_pr_*.png` (라이브 1440/390 히어로·섹션·전체 페이지)
+- 1440 / 1024 / 768 / 390 에서 가로 스크롤·요소 넘침 0건, 콘솔 에러 0건
+- 세계지도: 16개국 핀 + 서울 허브, 칩·핀·막대·상세 패널 연동 확인
+- 산업별 필터(8개 분야) 클릭 연동 확인, KO/EN 전환 시 제목·본문·차트·상세 패널 전체 전환 확인
+- 금지어 스캔 0건 (KO·EN·모바일)
+- 블로그 페이지·개인정보처리방침·네이버 서치어드바이저 메타태그(`d9b2b3048c4ff613f67abc4c0a0bee74a79fa0ec`) 유지
 
-재검증:
+## 블로그 운영 메모
 
-```bash
-python3 work/abb-pr/_shots/capture.py    # 섹션별 캡처 + 레이아웃 감사
-python3 work/abb-pr/_shots/fullpage.py   # 전체 페이지 이어붙인 미리보기
-python3 work/abb-pr/_shots/audit.py      # 브레이크포인트별 넘침 검사
-```
-
-## 블로그 운영 메모 (2026-12-13 시작)
-
-- 목록: `/blog/` · 개별 글: `/blog/{slug}.html` (정적 HTML). 상단 메뉴·푸터의 `블로그` 링크로 연결.
+- 목록: `/blog/` · 개별 글: `/blog/{slug}.html` (정적 HTML). 상단 메뉴·푸터의 `인사이트`·`블로그` 링크로 연결.
 - 글 한 편의 기본 구성: 질문형 H2 5~6개 → 핵심 요약(TL;DR) → 비교표 1개 → FAQ(details) → 참고 자료 → 상담 CTA.
 - 필수 JSON-LD: `Article` + `FAQPage` + `BreadcrumbList` (목록 페이지는 `Blog`).
-- 규칙: 이모지 금지, 전화번호·카카오톡 링크 금지(이메일·상담 폼만), "미디어 소유·직접 운영" 표현 금지, 없는 수치·고객사례 창작 금지.
-- 새 글을 올릴 때: 파일 추가 → `blog/index.html` 카드 추가 → `sitemap.xml` URL 추가 → `llms.txt`의 "블로그 글" 목록 갱신.
-- 연재 계획: 주 2회(사용자 지시, 2026-12-12). 정기 발행은 예약 작업으로 등록해 운영한다.
+- 새 글을 올릴 때: 파일 추가 → `blog/index.html` 카드 추가 → `index.html` 인사이트 카드 추가 → `sitemap.xml` URL 추가 →
+  `llms.txt`의 "블로그 글" 목록 갱신.
+- 연재 계획: 주 2회(수·토 09:30). 정기 발행은 예약 작업으로 등록해 운영한다.
