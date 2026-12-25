@@ -2,7 +2,7 @@
    ABB PR — abbpr.kr 홈 (2026-12-25 리뉴얼)
    - KO/EN 전환, 4대 모듈 탭, 인터랙티브 세계지도(자체 내장 SVG) + 국가별 차트
    - 산업별 미디어 풀 필터, 문의 폼(공용 Google Apps Script intake.js), 카운터, 등장 효과
-   데이터: assets/js/abb-data.js (2026-12-25 v3 기자 마스터 집계), assets/js/abb-land.js
+   데이터: assets/js/abb-data.js (2026-12-25 v4 기자 마스터 집계), assets/js/abb-land.js
    ========================================================================== */
 (function () {
   'use strict';
@@ -94,7 +94,26 @@
       '<rect x="6.9" y="6.7" width="1.6" height="1.4" fill="#F1BF00"/>' +
       '<rect x="7.55" y="5.5" width=".3" height="4.6" fill="#AA151B"/></svg>',
     DE: '<svg viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#000"/>' +
-      '<rect y="5.33" width="24" height="5.34" fill="#DD0000"/><rect y="10.67" width="24" height="5.33" fill="#FFCE00"/></svg>'
+      '<rect y="5.33" width="24" height="5.34" fill="#DD0000"/><rect y="10.67" width="24" height="5.33" fill="#FFCE00"/></svg>',
+    CN: '<svg viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#DE2910"/>' +
+      '<path d="M4.2 2.4l.95 1.95 2.15.3-1.55 1.5.37 2.15-1.92-1.02-1.92 1.02.37-2.15-1.55-1.5 2.15-.3z" fill="#FFDE00"/>' +
+      '<g fill="#FFDE00"><circle cx="9.4" cy="2.2" r=".55"/><circle cx="10.8" cy="4" r=".55"/>' +
+      '<circle cx="10.8" cy="6.2" r=".55"/><circle cx="9.4" cy="8" r=".55"/></g></svg>',
+    FR: '<svg viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="8" height="16" fill="#0055A4"/>' +
+      '<rect x="8" width="8" height="16" fill="#fff"/><rect x="16" width="8" height="16" fill="#EF4135"/></svg>',
+    TW: '<svg viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#FE0000"/>' +
+      '<rect width="12" height="8" fill="#000095"/><circle cx="6" cy="4" r="2.2" fill="#fff"/>' +
+      '<g stroke="#fff" stroke-width=".45"><path d="M6 1.8v4.4M3.8 4h4.4M4.45 2.45l3.1 3.1M7.55 2.45l-3.1 3.1"/></g>' +
+      '<circle cx="6" cy="4" r=".9" fill="#000095"/></svg>',
+    BR: '<svg viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#009C3B"/>' +
+      '<path d="M12 1.6 22 8l-10 6.4L2 8z" fill="#FFDF00"/><circle cx="12" cy="8" r="3" fill="#002776"/>' +
+      '<path d="M9.4 7.1c1.7-.5 3.6-.3 5.3.9" stroke="#fff" stroke-width=".55" fill="none"/></svg>',
+    TR: '<svg viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="24" height="16" fill="#E30A17"/>' +
+      '<circle cx="8.6" cy="8" r="3.4" fill="#fff"/><circle cx="9.8" cy="8" r="2.7" fill="#E30A17"/>' +
+      '<path d="M15.4 6.3 15.78 7.47 17.02 7.47 16.02 8.2 16.4 9.38 15.4 8.65 14.4 9.38 14.78 8.2 13.78 7.47 15.02 7.47z" fill="#fff"/></svg>',
+    MX: '<svg viewBox="0 0 24 16" aria-hidden="true" focusable="false"><rect width="8" height="16" fill="#006847"/>' +
+      '<rect x="8" width="8" height="16" fill="#fff"/><rect x="16" width="8" height="16" fill="#CE1126"/>' +
+      '<circle cx="12" cy="8" r="1.7" fill="none" stroke="#8a6d3b" stroke-width=".6"/><circle cx="12" cy="8" r=".55" fill="#6b4f1d"/></svg>'
   };
 
   function flagMarkup(code) { return FLAGS[code] || ''; }
@@ -114,12 +133,12 @@
    * ------------------------------------------------------------------ */
   var META = {
     ko: {
-      title: 'ABB PR | 6,727명 검증 기자 네트워크 · 59개국 글로벌 PR 인텔리전스',
-      desc: '주식회사 ABB(ABB PR)는 국내 1,928명·해외 59개국 4,799명, 총 6,727명의 검증 기자 네트워크와 AI 기반 PR 인텔리전스를 결합한 글로벌 PR 플랫폼입니다. 7개 언어 현지화 배포와 도달·오픈·기사화 성과 리포트까지 한 팀이 수행합니다.'
+      title: 'ABB PR | 7,426명 검증 기자 네트워크 · 59개국 글로벌 PR 인텔리전스',
+      desc: '주식회사 ABB(ABB PR)는 국내 1,928명·해외 59개국 5,498명, 총 7,426명의 검증 기자 네트워크와 AI 기반 PR 인텔리전스를 결합한 글로벌 PR 플랫폼입니다. 7개 언어 현지화 배포와 도달·오픈·기사화 성과 리포트까지 한 팀이 수행합니다.'
     },
     en: {
-      title: 'ABB PR | 6,727 Verified Journalists in 59 Countries — Global PR Intelligence',
-      desc: 'ABB PR combines a verified network of 6,727 journalists — 1,928 in Korea and 4,799 across 59 countries — with AI-powered PR intelligence: localization in 7 languages, 1:1 distribution, and delivery-to-coverage reporting.'
+      title: 'ABB PR | 7,426 Verified Journalists in 59 Countries — Global PR Intelligence',
+      desc: 'ABB PR combines a verified network of 7,426 journalists — 1,928 in Korea and 5,498 across 59 countries — with AI-powered PR intelligence: localization in 7 languages, 1:1 distribution, and delivery-to-coverage reporting.'
     }
   };
 
@@ -130,10 +149,17 @@
       reporters: '기자',
       overseasKicker: 'GLOBAL NETWORK',
       allName: '해외 59개국·지역',
-      allSub: '4,799명 해외 기자 네트워크',
-      ofTotal: '전체 6,727명 중',
+      allSub: '5,498명 해외 기자 네트워크',
+      ofTotal: '전체 7,426명 중',
       shareOverseas: function (p) { return '해외 네트워크의 ' + p + '%'; },
-      shareTotal: function (p) { return '전체 6,727명의 ' + p + '%'; },
+      shareTotal: function (p) { return '전체 7,426명의 ' + p + '%'; },
+      shareKorea: function (p) { return '전체 7,426명의 ' + p + '%'; },
+      hubBadge: 'SEOUL HUB',
+      hubKicker: 'SEOUL HUB · KOREA',
+      hubOutlets: '국내 매체',
+      hubOutletsUnit: '곳',
+      hubSectors: '국내 주요 분야',
+      hubChip: '대한민국',
       langLabel: '배포 언어',
       sectorsLabel: '주요 분야',
       outletsLabel: '주요 매체',
@@ -143,25 +169,25 @@
       allLangsList: 'EN · JA · ID · VI · TR · TH · ZH-TW',
       globalMediaNote: '전 세계 대상 글로벌 미디어 115명 포함',
       privacyNote: '개인정보(기자 성명·이메일)는 공개하지 않습니다.',
-      asOf: '집계 기준 2026. 12. 25. · ABB PR 기자 마스터 v3',
+      asOf: '집계 기준 2026. 12. 25. · ABB PR 기자 마스터 v4',
       countryKicker: 'COUNTRY · MEDIA DATABASE',
       inNetwork: '해외 네트워크',
       hubs: '서울 허브',
       hubLabel: '서울 허브 · 국내 1,928명',
-      mapAria: 'ABB PR 해외 기자 네트워크 세계지도 — 국가를 누르면 상세가 표시됩니다',
+      mapAria: 'ABB PR 글로벌 기자 네트워크 세계지도 — 국가를 누르면 상세가 표시됩니다',
       chipsAria: '국가 선택',
-      barTitle: '국가별 해외 기자 네트워크 — 주요 16개국',
+      barTitle: '국가별 기자 네트워크 — 대한민국 1위 · 해외 주요 16개국',
       barSub: '막대를 누르면 지도와 상세 패널이 해당 국가로 이동합니다',
       allListSummary: '전체 59개국 목록 보기',
-      allListCount: '59개국 4,684명 + 글로벌 미디어 115명',
+      allListCount: '59개국 5,383명 + 글로벌 미디어 115명',
       allListNote: '국가명 옆 숫자는 해당 국가의 해외 발송가능 기자 수이며, 글로벌 미디어(115명)는 국가 구분 없이 별도로 포함됩니다.',
       secKicker: 'INDUSTRY COVERAGE',
       secDom: '국내',
       secOv: '해외',
-      secTotal: '전체 6,727명',
+      secTotal: '전체 7,426명',
       secShare: '전체의',
       secOutlets: '이 분야 주요 매체',
-      sectorNote: '기자 마스터 v3의 부서/분야·타겟분류를 기준으로 자동 분류한 집계입니다. 한 기자가 여러 분야에 걸쳐 있으면 대표 분야 하나로 셉니다.',
+      sectorNote: '기자 마스터 v4의 부서/분야·타겟분류를 기준으로 자동 분류한 집계입니다. 한 기자가 여러 분야에 걸쳐 있으면 대표 분야 하나로 셉니다.',
       legendHub: '서울 허브',
       legendNode: '해외 기자 네트워크',
       legendArc: '서울 → 거점 배포 라인',
@@ -178,10 +204,17 @@
       reporters: 'journalists',
       overseasKicker: 'GLOBAL NETWORK',
       allName: '59 countries worldwide',
-      allSub: '4,799 overseas journalists',
-      ofTotal: 'of 6,727 total',
+      allSub: '5,498 overseas journalists',
+      ofTotal: 'of 7,426 total',
       shareOverseas: function (p) { return p + '% of the overseas network'; },
-      shareTotal: function (p) { return p + '% of all 6,727 journalists'; },
+      shareTotal: function (p) { return p + '% of all 7,426 journalists'; },
+      shareKorea: function (p) { return p + '% of all 7,426 journalists'; },
+      hubBadge: 'SEOUL HUB',
+      hubKicker: 'SEOUL HUB · KOREA',
+      hubOutlets: 'Media outlets in Korea',
+      hubOutletsUnit: 'outlets',
+      hubSectors: 'Leading beats in Korea',
+      hubChip: 'South Korea',
       langLabel: 'Language',
       sectorsLabel: 'Top sectors',
       outletsLabel: 'Top outlets',
@@ -191,25 +224,25 @@
       allLangsList: 'EN · JA · ID · VI · TR · TH · ZH-TW',
       globalMediaNote: 'Includes 115 global media outlets',
       privacyNote: 'Individual journalist names and emails are not shown.',
-      asOf: 'Data as of 25 Dec 2026 · ABB PR Journalist Master v3',
+      asOf: 'Data as of 25 Dec 2026 · ABB PR Journalist Master v4',
       countryKicker: 'COUNTRY · MEDIA DATABASE',
       inNetwork: 'overseas network',
       hubs: 'Seoul hub',
       hubLabel: 'Seoul hub · 1,928 in Korea',
       mapAria: 'ABB PR global journalist network map — select a country for details',
       chipsAria: 'Select a country',
-      barTitle: 'Overseas journalists by country — top 16 markets',
+      barTitle: 'Journalists by country — Korea No.1 · top 16 overseas markets',
       barSub: 'Select a bar to move the map and detail panel to that country',
       allListSummary: 'View all 59 countries',
-      allListCount: '4,684 in 59 countries + 115 global media',
+      allListCount: '5,383 in 59 countries + 115 global media',
       allListNote: 'Numbers show overseas journalists available for distribution in each country. 115 global media outlets are counted separately, not by country.',
       secKicker: 'INDUSTRY COVERAGE',
       secDom: 'Korea',
       secOv: 'Overseas',
-      secTotal: 'of 6,727 total',
+      secTotal: 'of 7,426 total',
       secShare: 'Share of total',
       secOutlets: 'Leading outlets in this pool',
-      sectorNote: 'Aggregated by automatically classifying the beat and target fields of Journalist Master v3. Each journalist is counted once under their primary beat.',
+      sectorNote: 'Aggregated by automatically classifying the beat and target fields of Journalist Master v4. Each journalist is counted once under their primary beat.',
       legendHub: 'Seoul hub',
       legendNode: 'Overseas journalist network',
       legendArc: 'Seoul → market distribution line',
@@ -435,6 +468,10 @@
     var s = Tt();
     var html = '<button type="button" class="net-chip net-chip--all' + (state.country === 'ALL' ? ' is-active' : '') +
       '" data-code="ALL" aria-pressed="' + (state.country === 'ALL') + '">' + esc(s.all) + ' <b>' + fmt(D.totals.overseas) + '</b></button>';
+    var hubOn = state.country === 'KR';
+    html += '<button type="button" class="net-chip net-chip--hub' + (hubOn ? ' is-active' : '') +
+      '" data-code="KR" aria-pressed="' + hubOn + '" aria-label="' + esc(s.hubChip + ' ' + fmt(D.hub.n)) + '">' +
+      '<span class="flag flag--sm" data-flag="KR"></span><span>' + esc(s.hubChip) + '</span><b>' + fmt(D.hub.n) + '</b></button>';
     D.countries.forEach(function (c) {
       var on = state.country === c.code;
       var name = state.lang === 'en' ? c.en : c.ko;
@@ -495,7 +532,8 @@
         '</g>';
     });
 
-    var hubEl = '<g class="abb-hub" aria-hidden="true">' +
+    var hubOn = sel === 'KR';
+    var hubEl = '<g class="abb-hub abb-hub--click' + (hubOn ? ' is-active' : '') + '" data-code="KR" role="button" tabindex="0" aria-label="' + esc(s.hubChip + ' · ' + fmt(hub.n)) + '">' +
       '<circle class="abb-hub__pulse" cx="' + hub.x + '" cy="' + hub.y + '" r="' + (narrow ? 22 : 19) + '"/>' +
       '<circle class="abb-hub__dot" cx="' + hub.x + '" cy="' + hub.y + '" r="' + (narrow ? 16 : 15) + '"/>' +
       (narrow ? '' : '<text class="abb-hub__code" x="' + hub.x + '" y="' + (hub.y + 4.5) + '" font-size="11.5">KR</text>' +
@@ -541,6 +579,22 @@
             '<div class="nd__allrow"><span></span><i><em style="width:' + (c.n / max * 100).toFixed(1) + '%"></em></i></div>';
         }).join('') + '</div></div>' +
         '<div class="nd__note">' + esc(s.globalMediaNote) + '<br>' + esc(s.asOf) + '</div>';
+    } else if (state.country === 'KR') {
+      var hub = D.hub;
+      var shareK = (hub.n / D.totals.total * 100).toFixed(1);
+      html = '<div class="nd__kicker">' + esc(s.hubKicker) + '</div>' +
+        '<div class="nd__top" style="margin-top:12px"><span class="flag flag--lg" data-flag="KR"></span>' +
+        '<div class="nd__name">' + esc(lang === 'en' ? hub.en : hub.ko) + '<span>' + esc(lang === 'en' ? hub.ko : hub.en) + ' · KR</span></div></div>' +
+        '<div class="nd__count"><strong>' + fmt(hub.n) + '</strong><em>' + (lang === 'en' ? 'journalists' : '명') + '</em></div>' +
+        '<div class="nd__share"><div class="nd__share-track"><i style="width:' + shareK + '%"></i></div>' +
+        '<p>' + esc(s.shareKorea(shareK)) + '</p></div>' +
+        '<div class="nd__lang"><b>' + esc(s.langLabel) + '</b> ' + esc(lang === 'en' ? 'Korean' : hub.lang) + '</div>' +
+        '<div class="nd__block"><h4>' + esc(s.hubSectors) + '</h4><div class="nd__secs">' +
+        (D.hubDomesticSectors || []).slice(0, 5).map(function (x) {
+          return '<div class="nd__sec"><i></i>' + esc(lang === 'en' ? x.en : x.ko) + '<b>' + fmt(x.n) + '</b></div>';
+        }).join('') + '</div></div>' +
+        '<div class="nd__block"><h4>' + esc(s.hubOutlets) + '</h4><div class="nd__tiers"><span>' + fmt(D.totals.outletsDomestic) + ' ' + esc(s.hubOutletsUnit) + '</span></div></div>' +
+        '<div class="nd__note">' + esc(s.privacyNote) + '<br>' + esc(s.asOf) + '</div>';
     } else {
       var c = countryByCode(state.country);
       if (!c) { state.country = 'ALL'; return renderDetail(); }
@@ -577,8 +631,17 @@
     var el = $('#netBars');
     if (!el || !D) return;
     var lang = state.lang;
-    var max = D.countries[0].n;
-    el.innerHTML = D.countries.map(function (c) {
+    var s = Tt();
+    var max = Math.max(D.hub.n, D.countries[0].n);
+    var hubOn = state.country === 'KR';
+    var html = '<button type="button" class="net-bar net-bar--hub' + (hubOn ? ' is-active' : '') + '" data-code="KR"' +
+      ' aria-pressed="' + hubOn + '" aria-label="' + esc(s.hubChip + ' ' + fmt(D.hub.n)) + '">' +
+      '<span class="net-bar__id"><span class="flag flag--sm" data-flag="KR"></span>' +
+      '<span>' + esc(s.hubChip) + '</span><span class="net-bar__code">KR</span>' +
+      '<span class="net-bar__badge">' + esc(s.hubBadge) + '</span></span>' +
+      '<span class="net-bar__track" aria-hidden="true"><i style="width:' + (D.hub.n / max * 100).toFixed(2) + '%"></i></span>' +
+      '<span class="net-bar__n">' + fmt(D.hub.n) + '</span></button>';
+    html += D.countries.map(function (c) {
       var on = state.country === c.code;
       var name = lang === 'en' ? c.en : c.ko;
       return '<button type="button" class="net-bar' + (on ? ' is-active' : '') + '" data-code="' + c.code +
@@ -588,6 +651,7 @@
         '<span class="net-bar__track" aria-hidden="true"><i style="width:' + (c.n / max * 100).toFixed(2) + '%"></i></span>' +
         '<span class="net-bar__n">' + fmt(c.n) + '</span></button>';
     }).join('');
+    el.innerHTML = html;
     paintFlags(el);
   }
 
@@ -649,12 +713,11 @@
     board.addEventListener('click', function (e) {
       var chip = e.target.closest('[data-code]');
       if (!chip) return;
-      if (chip.closest('.abb-hub')) return;
       selectCountry(chip.getAttribute('data-code'));
     });
     board.addEventListener('keydown', function (e) {
       if (e.key !== 'Enter' && e.key !== ' ') return;
-      var node = e.target.closest('.abb-node');
+      var node = e.target.closest('.abb-node, .abb-hub');
       if (!node) return;
       e.preventDefault();
       selectCountry(node.getAttribute('data-code'));
