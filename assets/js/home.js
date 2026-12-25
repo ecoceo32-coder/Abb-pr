@@ -169,7 +169,7 @@
       formErr: '필수 항목을 확인해 주세요. 개인정보 수집·이용 동의도 함께 확인해 주세요.',
       formSending: '전송 중입니다…',
       formSent: '문의가 접수되었습니다. 남겨 주신 연락처로 영업일 기준 회신드립니다.',
-      formFail: '전송이 확인되지 않았습니다. 잠시 후 다시 시도하시거나 ecoceo32@gmail.com 으로 보내 주세요.',
+      formFail: '전송이 확인되지 않았습니다. 잠시 후 다시 시도하시거나 info@abbpr.kr 으로 보내 주세요.',
       formBtn: '배포 문의 보내기'
     },
     en: {
@@ -217,7 +217,7 @@
       formErr: 'Please check the required fields and the privacy consent.',
       formSending: 'Sending…',
       formSent: 'Thank you — your inquiry has been received. We will reply within one business day.',
-      formFail: 'We could not confirm the delivery. Please try again, or email ecoceo32@gmail.com.',
+      formFail: 'We could not confirm the delivery. Please try again, or email info@abbpr.kr.',
       formBtn: 'Send inquiry'
     }
   };

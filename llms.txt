@@ -12,7 +12,7 @@
 - 대표: 정주필
 - 사업자등록번호: 817-86-02211
 - 주소: 서울특별시 서초구 강남대로 365, 17층
-- 이메일: ecoceo32@gmail.com (주식회사 ABB 홍보팀)
+- 이메일: info@abbpr.kr (주식회사 ABB 홍보팀)
 - 웹사이트: https://abbpr.kr/
 - 언어: 한국어 (ko-KR) · English (KO/EN 전환 지원)
 
@@ -103,4 +103,4 @@
 ## 연락
 
 - 상담: https://abbpr.kr/#contact
-- 이메일: ecoceo32@gmail.com
+- 이메일: info@abbpr.kr

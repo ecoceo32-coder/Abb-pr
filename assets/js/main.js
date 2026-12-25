@@ -190,7 +190,7 @@
       if (notConnected) {
         if (hint) {
           hint.className = 'form__hint';
-          hint.textContent = '폼 전송 연동 준비 중입니다. 급하시면 ecoceo32@gmail.com 으로 같은 내용을 보내 주세요.';
+          hint.textContent = '폼 전송 연동 준비 중입니다. 급하시면 info@abbpr.kr 으로 같은 내용을 보내 주세요.';
         }
         return;
       }
@@ -221,7 +221,7 @@
         if (submitBtn) { submitBtn.disabled = false; }
         if (hint) {
           hint.className = 'form__hint is-err';
-          hint.textContent = '전송이 확인되지 않았습니다. 잠시 후 다시 시도하시거나 ecoceo32@gmail.com 으로 보내 주세요.';
+          hint.textContent = '전송이 확인되지 않았습니다. 잠시 후 다시 시도하시거나 info@abbpr.kr 으로 보내 주세요.';
         }
       });
     });

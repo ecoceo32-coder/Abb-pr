@@ -190,20 +190,7 @@ input,select,textarea{ font:inherit; color:inherit; }
   display:flex; align-items:center; justify-content:space-between; gap:32px;
 }
 .brand{ display:inline-flex; align-items:center; gap:12px; }
-.brand__mark{ color:var(--gold-2); }
-.brand__mark svg{ width:30px; height:30px; }
-.brand__text{ display:flex; flex-direction:column; line-height:1; }
-.brand__text b{
-  font-size:1.32rem; font-weight:800; letter-spacing:.18em;
-  color:#fff;
-}
-.brand__text i{
-  font-style:normal;
-  font-size:8.5px; font-weight:500;
-  letter-spacing:.24em; text-transform:uppercase;
-  color:rgba(255,255,255,.5);
-  margin-top:8px;
-}
+.brand__logo{ display:block; height:40px; width:auto; }
 .nav{ display:flex; align-items:center; gap:clamp(16px, 2.2vw, 34px); }
 .nav > a{
   position:relative;
@@ -1159,7 +1146,7 @@ input,select,textarea{ font:inherit; color:inherit; }
   gap:clamp(36px, 6vw, 88px);
   padding-bottom:clamp(40px, 5vw, 68px);
 }
-.brand--footer .brand__text b{ font-size:1.2rem; }
+.brand--footer .brand__logo{ height:56px; }
 .footer__pitch{
   margin-top:22px;
   font-size:.855rem; line-height:1.85;
@@ -1487,7 +1474,8 @@ input,select,textarea{ font:inherit; color:inherit; }
   .partner-grid{ grid-template-columns:1fr; }
   .ribbon__list li{ border-left:0; padding-left:0; padding-block:4px; }
   .hero__facts{ grid-template-columns:1fr 1fr; }
-  .brand__text i{ display:none; }
+  .brand__logo{ height:34px; }
+  .brand--footer .brand__logo{ height:48px; }
   .btn{ height:52px; padding:0 20px; }
 }
 
