@@ -53,7 +53,7 @@ window.PRICING = {
       desc: { ko: '보도자료 작성까지 한 번에 — 가장 많이 선택하는 패키지', en: 'Writing included — the most chosen package' },
       features: [
         { ko: '국문 보도자료 작성', en: 'Korean press release writing' },
-        { ko: '국내 기자 1,928명 1:1 배포', en: '1:1 distribution to 1,928 Korean journalists' },
+        { ko: '네이버 노출 5개 + 구글 노출 10개', en: '5 Naver + 10 Google news placements' },
         { ko: '자체 미디어 3사 게재 (CEO투데이 · AI투데이 · 블록체인투데이)', en: 'Three in-house outlets (CEO TODAY · AI TODAY · BLOCKCHAIN TODAY)' },
         { ko: 'SNS 3채널 배포 (X · LinkedIn · 투데이채널)', en: 'SNS distribution on three channels (X · LinkedIn · Today Channel)' },
         { ko: '성과 리포트', en: 'Performance report' }
