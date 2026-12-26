@@ -33,9 +33,9 @@ window.PRICING = {
       featured: false,
       price: 600000,
       usd: 440,
-      desc: { ko: '국내 기자 1,928명에게 1:1로 닿는 기본 패키지', en: 'The essentials — 1:1 delivery to 1,928 Korean journalists' },
+      desc: { ko: '네이버 2곳·구글 3곳으로 빠르게 알리는 기본 패키지', en: 'Essential package with 2 Naver + 3 Google placements' },
       features: [
-        { ko: '국내 기자 1,928명 타겟 1:1 배포', en: '1:1 distribution to 1,928 Korean journalists' },
+        { ko: '네이버 2곳 + 구글 3곳 게재', en: '2 Naver + 3 Google media placements' },
         { ko: '자체 미디어 1사 게재', en: 'Publication in one in-house media outlet' },
         { ko: '국내 SNS 배포 (X · 투데이채널)', en: 'Domestic SNS distribution (X · Today Channel)' },
         { ko: '성과 리포트', en: 'Performance report' }
