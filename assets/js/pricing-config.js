@@ -71,7 +71,7 @@ window.PRICING = {
       desc: { ko: '영문 작성·번역으로 해외 59개국 기자에게', en: 'English writing and translation to journalists in 59 countries' },
       features: [
         { ko: '영문 보도자료 작성·번역', en: 'English press release writing and translation' },
-        { ko: '해외 기자 5,498명 1:1 배포 (59개국·지역)', en: '1:1 distribution to 5,498 overseas journalists (59 countries and regions)' },
+        { ko: '국내 네이버 노출 5개 · 구글 10개 + 해외 기사 400개', en: '5 Naver + 10 Google (KR) + 400 global media pickups' },
         { ko: '영문 SNS 배포 (X · LinkedIn)', en: 'English SNS distribution (X · LinkedIn)' },
         { ko: '오픈·클릭 리포트', en: 'Open and click report' }
       ]
