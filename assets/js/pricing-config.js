@@ -35,7 +35,7 @@ window.PRICING = {
       usd: 440,
       desc: { ko: '네이버 2곳·구글 3곳으로 빠르게 알리는 기본 패키지', en: 'Essential package with 2 Naver + 3 Google placements' },
       features: [
-        { ko: '네이버 2곳 + 구글 3곳 게재', en: '2 Naver + 3 Google news placements' },
+        { ko: '네이버 제휴 매체 2곳 + 구글 뉴스 3곳 게재', en: '2 Naver + 3 Google News media placements' },
         { ko: '자체 미디어 1사 게재', en: 'Publication in one in-house media outlet' },
         { ko: '국내 SNS 배포 (X · 투데이채널)', en: 'Domestic SNS distribution (X · Today Channel)' },
         { ko: '성과 리포트', en: 'Performance report' }
@@ -53,7 +53,7 @@ window.PRICING = {
       desc: { ko: '보도자료 작성까지 한 번에 — 가장 많이 선택하는 패키지', en: 'Writing included — the most chosen package' },
       features: [
         { ko: '국문 보도자료 작성', en: 'Korean press release writing' },
-        { ko: '네이버 노출 5개 + 구글 노출 10개', en: '5 Naver + 10 Google news placements' },
+        { ko: '네이버 제휴 매체 5곳 + 구글 뉴스 10곳 게재', en: '5 Naver + 10 Google News media placements' },
         { ko: '자체 미디어 3사 게재 (CEO투데이 · AI투데이 · 블록체인투데이)', en: 'Three in-house outlets (CEO TODAY · AI TODAY · BLOCKCHAIN TODAY)' },
         { ko: 'SNS 3채널 배포 (X · LinkedIn · 투데이채널)', en: 'SNS distribution on three channels (X · LinkedIn · Today Channel)' },
         { ko: '성과 리포트', en: 'Performance report' }
@@ -68,10 +68,10 @@ window.PRICING = {
       featured: false,
       price: 1800000,
       usd: 1330,
-      desc: { ko: '영문 작성·번역 + 해외 기사 400개 배포', en: 'English writing and translation with 400 global media pickups' },
+      desc: { ko: '영문 작성·번역 + 해외 영문 매체 약 400곳 게재', en: 'English writing and translation + ~400 overseas English media placements' },
       features: [
         { ko: '영문 보도자료 작성·번역', en: 'English press release writing and translation' },
-        { ko: '국내 네이버 노출 5개 · 구글 10개 + 해외 기사 400개', en: '5 Naver + 10 Google (KR) + 400 global media pickups' },
+        { ko: '국내(네이버 5·구글 10) + 해외 영문 매체 약 400곳 게재 (단일 언어)', en: 'KR (5 Naver · 10 Google) + ~400 English global pickups' },
         { ko: '영문 SNS 배포 (X · LinkedIn)', en: 'English SNS distribution (X · LinkedIn)' },
         { ko: '오픈·클릭 리포트', en: 'Open and click report' }
       ]
@@ -85,9 +85,9 @@ window.PRICING = {
       featured: false,
       price: 3500000,
       usd: 2590,
-      desc: { ko: '네이버 10·구글 20·해외 400+, 7개 언어, 자체 미디어 3사, SNS까지', en: '10 Naver · 20 Google · 400+ global pickups, 7 languages, three in-house outlets and SNS' },
+      desc: { ko: '네이버 10·구글 20 + 해외 7개 언어 400곳+, 자체 3사·SNS까지', en: '10 Naver · 20 Google + 400+ multilingual global pickups in 7 languages, three in-house outlets and SNS' },
       features: [
-        { ko: '국내 네이버 노출 10개 · 구글 20개 + 해외 기사 400개 이상', en: '10 Naver + 20 Google (KR) + 400+ global media pickups' },
+        { ko: '국내(네이버 10·구글 20) + 해외 7개 언어 매체 400곳 이상 게재', en: 'KR (10 Naver · 20 Google) + 400+ multilingual global pickups' },
         { ko: '7개 언어 현지화 배포 (EN · JA · ID · VI · TR · TH · ZH-TW)', en: 'Localized distribution in 7 languages (EN · JA · ID · VI · TR · TH · ZH-TW)' },
         { ko: '자체 미디어 3사 게재', en: 'Publication in three in-house outlets' },
         { ko: '국내외 SNS 풀배포', en: 'Full domestic and global SNS distribution' },
@@ -117,7 +117,7 @@ window.PRICING = {
       usdPrepay: 7100,
       desc: { ko: '한 달에 1건, 가장 가볍게 시작하는 연간 구독', en: 'One release a month — the lightest way to stay in the news' },
       features: [
-        { ko: '국내 PR 프로 범위 월 1건 (보도자료 작성 + 국내 1,928명 1:1 배포)', en: 'One Korea PR Pro release a month (writing + 1:1 to 1,928 Korean journalists)' },
+        { ko: '국내 PR 프로 기준 (보도자료 작성 + 네이버 5·구글 10 게재)', en: 'Korea PR Pro scope (writing + 5 Naver · 10 Google placements)' },
         { ko: '자체 미디어 3사 게재', en: 'Publication in three in-house outlets' },
         { ko: 'SNS 3채널 배포 (X · LinkedIn · 투데이채널)', en: 'SNS distribution on three channels (X · LinkedIn · Today Channel)' },
         { ko: '건별 성과 리포트', en: 'Performance report for every release' }
@@ -140,8 +140,8 @@ window.PRICING = {
       usdPrepay: 12700,
       desc: { ko: '한 달 2건 + 분기별 글로벌 영문 PR', en: 'Two releases a month plus a global English release every quarter' },
       features: [
-        { ko: '국내 PR 프로 범위 월 2건 (보도자료 작성 + 국내 1,928명 1:1 배포)', en: 'Two Korea PR Pro releases a month (writing + 1:1 to 1,928 Korean journalists)' },
-        { ko: '분기별 글로벌 영문 PR (영문 작성·번역 + 해외 5,498명 배포)', en: 'A global English release every quarter (writing/translation + 5,498 overseas journalists)' },
+        { ko: '국내 PR 프로 기준 월 2건 (보도자료 작성 + 네이버 5·구글 10 게재)', en: 'Two Korea PR Pro releases a month (writing + 5 Naver · 10 Google placements)' },
+        { ko: '분기별 글로벌 영문 PR (영문 작성·번역 + 해외 영문 매체 약 400곳 게재)', en: 'A global English release every quarter (writing/translation + ~400 overseas English media placements)' },
         { ko: '자체 미디어 3사 게재 · SNS 3채널 배포', en: 'Three in-house outlets and three SNS channels' },
         { ko: '월간 리포트', en: 'Monthly report' }
       ]
@@ -161,10 +161,10 @@ window.PRICING = {
       discountPct: 35,
       prepayPrice: 31320000,
       usdPrepay: 23100,
-      desc: { ko: '7개 언어 · 7,426명, 글로벌 커버리지를 상시로', en: '7 languages and 7,426 journalists, always on' },
+      desc: { ko: '국내(네이버 10·구글 20) + 해외 7개 언어 400곳+, 글로벌 커버리지를 상시로', en: '10 Naver · 20 Google + 400+ in 7 languages, always on' },
       features: [
         { ko: '글로벌 7개국어 풀패키지 범위 월 2~4건 (연 36건)', en: 'Two to four Global 7-language Full releases a month (36 a year)' },
-        { ko: '7개 언어 · 7,426명 기자 배포', en: 'Distribution in 7 languages to 7,426 journalists' },
+        { ko: '국내(네이버 10·구글 20) + 해외 7개 언어 매체 400곳 이상 게재', en: 'KR (10 Naver · 20 Google) + 400+ multilingual global media placements' },
         { ko: '자체 미디어 3사 집중 노출', en: 'Focused exposure across three in-house outlets' },
         { ko: '글로벌 SNS 풀배포', en: 'Full global SNS distribution' },
         { ko: 'CEO 인터뷰 연 2회', en: 'Two CEO interviews a year' }
