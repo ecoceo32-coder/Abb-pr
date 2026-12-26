@@ -57,6 +57,10 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
     });
   }
+  /* 기능 문구의 **굵게** 표시 — 먼저 HTML 이스케이프한 뒤 **…** 토큰만 <strong>으로 바꾼다 (임의 태그·XSS 불가) */
+  function rich(s) {
+    return esc(s).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  }
   function checkIcon() {
     return '<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="8.2" stroke="currentColor" stroke-width="1.5"/><path d="m6.4 10.2 2.4 2.4 4.8-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   }
@@ -65,7 +69,7 @@
   /* ---------------- 카드 ---------------- */
   function featuresHtml(list) {
     return '<ul class="pr-card__list">' + list.map(function (f) {
-      return '<li>' + checkIcon() + '<span>' + esc(L(f)) + '</span></li>';
+      return '<li>' + checkIcon() + '<span>' + rich(L(f)) + '</span></li>';
     }).join('') + '</ul>';
   }
 
