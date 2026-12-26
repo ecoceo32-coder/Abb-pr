@@ -35,7 +35,7 @@ window.PRICING = {
       usd: 440,
       desc: { ko: '네이버 2곳·구글 3곳으로 빠르게 알리는 기본 패키지', en: 'Essential package with 2 Naver + 3 Google placements' },
       features: [
-        { ko: '네이버 2곳 + 구글 3곳 게재', en: '2 Naver + 3 Google media placements' },
+        { ko: '네이버 2곳 + 구글 3곳 게재', en: '2 Naver + 3 Google news placements' },
         { ko: '자체 미디어 1사 게재', en: 'Publication in one in-house media outlet' },
         { ko: '국내 SNS 배포 (X · 투데이채널)', en: 'Domestic SNS distribution (X · Today Channel)' },
         { ko: '성과 리포트', en: 'Performance report' }
@@ -68,7 +68,7 @@ window.PRICING = {
       featured: false,
       price: 1800000,
       usd: 1330,
-      desc: { ko: '영문 작성·번역으로 해외 59개국 기자에게', en: 'English writing and translation to journalists in 59 countries' },
+      desc: { ko: '영문 작성·번역 + 해외 기사 400개 배포', en: 'English writing and translation with 400 global media pickups' },
       features: [
         { ko: '영문 보도자료 작성·번역', en: 'English press release writing and translation' },
         { ko: '국내 네이버 노출 5개 · 구글 10개 + 해외 기사 400개', en: '5 Naver + 10 Google (KR) + 400 global media pickups' },
@@ -85,9 +85,9 @@ window.PRICING = {
       featured: false,
       price: 3500000,
       usd: 2590,
-      desc: { ko: '국내외 7,426명, 7개 언어, 자체 미디어 3사, SNS까지', en: '7,426 journalists, 7 languages, three in-house outlets and SNS' },
+      desc: { ko: '네이버 10·구글 20·해외 400+, 7개 언어, 자체 미디어 3사, SNS까지', en: '10 Naver · 20 Google · 400+ global pickups, 7 languages, three in-house outlets and SNS' },
       features: [
-        { ko: '국내 1,928명 + 해외 5,498명, 총 7,426명 배포', en: '1,928 in Korea and 5,498 overseas — 7,426 journalists in total' },
+        { ko: '국내 네이버 노출 10개 · 구글 20개 + 해외 기사 400개 이상', en: '10 Naver + 20 Google (KR) + 400+ global media pickups' },
         { ko: '7개 언어 현지화 배포 (EN · JA · ID · VI · TR · TH · ZH-TW)', en: 'Localized distribution in 7 languages (EN · JA · ID · VI · TR · TH · ZH-TW)' },
         { ko: '자체 미디어 3사 게재', en: 'Publication in three in-house outlets' },
         { ko: '국내외 SNS 풀배포', en: 'Full domestic and global SNS distribution' },
